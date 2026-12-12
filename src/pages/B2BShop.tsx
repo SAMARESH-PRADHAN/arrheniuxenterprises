@@ -222,7 +222,7 @@ const B2BShop = () => {
       "contactPerson",
       "mobile",
       "email",
-      "gst",
+      // "gst",
       "address",
       "city",
       "state",
@@ -259,7 +259,7 @@ const B2BShop = () => {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [verified]);
-  useLockBodyScroll(!verified && !restoringSession); // ← add this line
+  // useLockBodyScroll(!verified && !restoringSession); // ← add this line
   // locks scroll while the verification gate is shown
   const activeSub =
     view.step !== "subs"
@@ -640,8 +640,8 @@ const B2BShop = () => {
   if (!verified) {
     return (
       <Layout>
-        <section className="container-x py-16 min-h-[60vh] flex items-center justify-center animate-fade-in">
-          <div className="w-full max-w-lg border border-border bg-card p-6 shadow-sm animate-scale-in">
+        <section className="container-x py-8 md:py-16 min-h-[60vh] flex items-start md:items-center justify-center animate-fade-in">
+  <div className="w-full max-w-lg border border-border bg-card p-6 shadow-sm animate-scale-in max-h-[90vh] overflow-y-auto overscroll-contain">
             <span className="text-xs font-bold uppercase tracking-widest text-primary">
               B2B Access
             </span>
@@ -707,7 +707,7 @@ const B2BShop = () => {
                     onChange={(v) => setAgentForm({ ...agentForm, email: v })}
                   />
                   <GateField
-                    label="GST Number *"
+label="GST Number (optional)"
                     value={agentForm.gst}
                     onChange={(v) => setAgentForm({ ...agentForm, gst: v })}
                   />
