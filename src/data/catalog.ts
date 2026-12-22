@@ -459,7 +459,7 @@ export const catalog: CatalogCategory[] = [
       { name: "160 GSM Dot Knit Polo T-Shirts", image: newdotnetpolyster160gsm, banner: bannerdotnetpolsyter160gsm},
       { name: "120 GSM Dot Knit Polo T-Shirts", image: newdotnetpolyster120gsm, banner: bannerdotnetpolyster120gsm},
       { name: "120 GSM Nirmal Knit Polo T-Shirts", image: newnirmalnetpolyster120gsm, banner: bannernirmalnetpolyster120gsm},
-      { name: "120 GSM Kohili Knit Plo T-Shirts", image: newkohilinetpolyster120gsm, banner: bannerkohilnetpolyster120gsm},
+      { name: "120 GSM Kohili Knit Polo T-Shirts", image: newkohilinetpolyster120gsm, banner: bannerkohilnetpolyster120gsm},
     ]),
     premium: makeSubs("custom-fabric-t-shirts", polos, "premium", [
       { name: "180 GSM Reebookknit Polo T-Shirts", image: new240gsmcottonpolotshirt, banner: banner240gsmcottonpolotshirt},
